@@ -1,0 +1,11 @@
+{
+  "name": "enterprise-ai-architecture",
+  "owner": { "name": "Glyphh Labs", "url": "https://glyphh.ai" },
+  "plugins": [
+    {
+      "name": "enterprise-ai-architecture",
+      "source": "./",
+      "description": "A reference architecture for enterprise AI in seven layers, with an AWS stack and an open stack, and an interactive 3D page Claude can rebuild for your own stack."
+    }
+  ]
+}

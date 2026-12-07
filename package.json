@@ -1,0 +1,13 @@
+{
+  "name": "enterprise-ai-architecture",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "The modern enterprise AI stack as a 3D world, and a Claude skill that carries it.",
+  "scripts": {
+    "test": "node --test test/",
+    "check": "node skills/enterprise-ai-architecture/scripts/check.mjs skills/enterprise-ai-architecture/site",
+    "docs": "node tools/build-docs.mjs"
+  }
+}

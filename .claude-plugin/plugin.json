@@ -1,0 +1,10 @@
+{
+  "name": "enterprise-ai-architecture",
+  "description": "A reference architecture for enterprise AI in seven layers, with an AWS stack and an open stack, and an interactive 3D page Claude can rebuild for your own stack.",
+  "version": "1.0.0",
+  "author": { "name": "Glyphh Labs", "url": "https://glyphh.ai" },
+  "homepage": "https://glyphh-ai.github.io/enterprise-ai-architecture/",
+  "repository": "https://github.com/glyphh-ai/enterprise-ai-architecture",
+  "license": "Apache-2.0",
+  "keywords": ["architecture", "enterprise", "ai", "mcp", "agents"]
+}

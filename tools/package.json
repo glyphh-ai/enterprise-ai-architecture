@@ -1,0 +1,16 @@
+{
+  "name": "enterprise-ai-architecture-tools",
+  "private": true,
+  "type": "module",
+  "description": "Build steps for the site: the logo file and the three.js bundle. The site itself needs no build.",
+  "scripts": {
+    "icons": "node build-icons.mjs",
+    "vendor": "esbuild vendor-entry.mjs --bundle --format=esm --minify --legal-comments=inline --outfile=../skills/enterprise-ai-architecture/site/vendor/three.bundle.js"
+  },
+  "devDependencies": {
+    "@lobehub/icons-static-svg": "^1.0.0",
+    "esbuild": "^0.25.0",
+    "simple-icons": "^16.0.0",
+    "three": "^0.180.0"
+  }
+}

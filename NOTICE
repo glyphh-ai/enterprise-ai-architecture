@@ -1,0 +1,18 @@
+The Enterprise AI Architecture
+Copyright 2026 Glyphh AI LLC
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes software and artwork from others:
+
+- three.js (https://threejs.org), Copyright 2010-2026 three.js authors, MIT License.
+  Bundled in skills/enterprise-ai-architecture/site/vendor/three.bundle.js.
+- Simple Icons (https://simpleicons.org), CC0 1.0 Universal.
+- Lobe Icons (https://github.com/lobehub/lobe-icons), Copyright LobeHub, MIT License.
+- gilbarbara/logos (https://github.com/gilbarbara/logos), CC0 1.0 Universal.
+- Logos from Wikimedia Commons (Workday, ServiceNow, SnapLogic) and the Boomi mark from boomi.com.
+
+Product names, logos and brands shown in the architecture are the property of their respective owners. They are
+used only to identify those products. Their use does not imply endorsement by, or affiliation with, the owners.
+The Apache-2.0 licence of this repository covers the code and the written content, and grants no right in any
+third party's trademark.

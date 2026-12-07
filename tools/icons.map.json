@@ -1,0 +1,19 @@
+{
+  "anthropic": "lobe:anthropic",
+  "openai": "lobe:openai",
+  "grok": "lobe:grok",
+  "grokbot": "lobe:grokbot",
+  "opencode": "lobe:opencode",
+  "pi": "lobe:pi",
+  "goose": "lobe:goose",
+  "cline": "lobe:cline",
+  "vercel": "lobe:vercel",
+  "ollama": "lobe:ollama",
+  "railway": "lobe:railway",
+  "replicate": "lobe:replicate",
+  "baseten": "lobe:baseten",
+  "mcp": "lobe:mcp",
+  "databricks": "si:databricks",
+  "zapier": "si:zapier",
+  "apache": "si:apache"
+}
