@@ -132,9 +132,15 @@ async function show(data) {
       say(`${project.name} has no architecture yet. Ask Claude to design it from the requirements, and it will be drawn here.`);
       return;
     }
-    arch = project ? project.architecture : REFERENCE;
+    // An entry of Glyphh's catalogue, read through the connector like a project is.
+    const entry = !project && data?.catalogue?.id ? (await call('catalogue_entry', { id: data.catalogue.id })).entry : null;
+    if (entry && !entry.architecture) {
+      say(`${entry.title} has no architecture to draw: it is a method, kept in the catalogue as a plan.`);
+      return;
+    }
+    arch = project ? project.architecture : entry ? entry.architecture : REFERENCE;
     view = arch.views[0].id;
-    title(project ? project.name : 'The Enterprise AI Architecture');
+    title(project ? project.name : entry ? entry.title : 'The Enterprise AI Architecture');
     if (project?.url) { $('open').href = project.url; $('open').hidden = false; }
     $('tabs').querySelector('[data-tab="sequence"]').disabled = !(arch.trace || []).length;
     say('');
