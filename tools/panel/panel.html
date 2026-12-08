@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glyphh architecture</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Inter:wght@400;500;600;700;800&display=swap">
+<style>/*__CSS__*/</style></head>
+<body data-mode="overview" data-tab="3d">
+<canvas id="world" aria-hidden="true"></canvas>
+
+<header class="strip" id="bar">
+  <div class="tabs" id="tabs" role="group" aria-label="How to see the architecture">
+    <button type="button" data-tab="3d" aria-pressed="true">3D</button>
+    <button type="button" data-tab="layers" aria-pressed="false">Layers</button>
+    <button type="button" data-tab="sequence" aria-pressed="false">Sequence</button>
+  </div>
+  <a class="btn primary small ext" id="open" href="https://platform.glyphh.ai/projects" hidden>Open in Glyphh</a>
+</header>
+
+<section class="head" id="head"><h1 class="display" id="title"></h1></section>
+
+<section class="dock" id="dock" aria-label="Controls">
+  <div class="views" id="views" role="group" aria-label="Which view to show"></div>
+  <div class="actions">
+    <button type="button" class="btn primary" id="trace-go">Trace a request</button>
+    <button type="button" class="btn ghost" id="whole" hidden>Whole stack</button>
+  </div>
+  <ol class="layers" id="layers" aria-label="Layers, top to bottom"></ol>
+</section>
+<aside class="card" id="card" aria-live="polite" hidden></aside>
+<p class="hint" id="hint">Drag to turn · tap a layer to ride in</p>
+
+<main class="sheet" id="sheet" hidden></main>
+<p class="state" id="state">Loading the architecture…</p>
+
+<script type="application/json" id="icons">__ICONS__</script>
+<script type="application/json" id="reference">__REFERENCE__</script>
+<script type="text/plain" id="viewer">__VIEWER__</script>
+<script type="module">__APP_JS__</script>
+<script type="module">__PANEL_JS__</script>
+</body></html>
